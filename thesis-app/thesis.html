@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transcendental Thesis</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Transcendental Thesis</h1>
+      <input id="search" type="search" placeholder="Search titles…" aria-label="Search titles" />
+      <a class="home-link" href="index.html" aria-label="Back to home">Back to Home</a>
+
+    </header>
+
+    <div class="container">
+      <nav id="sidebar" aria-label="Document navigation"></nav>
+      <main id="main">
+        <div class="content-toolbar">
+          <span id="currentTitle"></span>
+          <a id="openExternal" target="_blank" rel="noopener">Open in new tab</a>
+        </div>
+        <iframe id="viewer" title="Document Viewer" loading="lazy" referrerpolicy="no-referrer"></iframe>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
+

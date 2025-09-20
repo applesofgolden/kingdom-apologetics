@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Welcome | Transcendental Thesis</title>
+    <link rel="stylesheet" href="styles.css" />
+    <style>
+      main.welcome { display:flex; align-items:center; justify-content:center; height: calc(100vh - 56px); padding: 24px; }
+      .hero { max-width: 760px; text-align: center; background: var(--panel); padding: 28px 28px 32px; border-radius: 12px; border: 1px solid #252a36; }
+      .hero h2 { margin: 0 0 10px; font-size: 24px; }
+      .hero p  { margin: 8px 0 16px; color: var(--muted); }
+      .actions { margin-top: 10px; display:flex; justify-content:center; gap: 12px; flex-wrap: wrap; }
+      .btn { display:inline-block; padding: 10px 14px; border-radius: 10px; text-decoration: none; font-weight: 600; }
+      .btn-primary { background: var(--accent); color: #071024; }
+      .btn-primary:hover { filter: brightness(1.05); }
+      .subtle { color: var(--muted); font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Transcendental Thesis</h1>
+    </header>
+
+    <main class="welcome">
+      <section class="hero" aria-label="Welcome">
+        <h2>Welcome</h2>
+        <p>
+          Explore the Transcendental Thesis collection. Browse parts, sections, and individual PDFs
+          with a clean, searchable interface.
+        </p>
+        <div class="actions">
+          <a class="btn btn-primary" href="thesis.html">Browse the Transcendental Thesis</a>
+        </div>
+        <p class="subtle">Tip: You can deep-link directly to any PDF; the URL updates as you navigate.</p>
+      </section>
+    </main>
+  </body>
+</html>

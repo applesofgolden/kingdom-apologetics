@@ -1,0 +1,81 @@
+{
+  "title": "Transcendental Thesis",
+  "parts": [
+    {
+      "title": "Part 0 - Background",
+      "items": [
+        { "title": "Acknowledgements", "path": "../Transcendental-Thesis/Part 0 - Background/01-Acknowledgements.pdf" },
+        { "title": "Introduction", "path": "../Transcendental-Thesis/Part 0 - Background/02-Introduction.pdf" },
+        { "title": "A Simple Van Tilian Framework", "path": "../Transcendental-Thesis/Part 0 - Background/03-A-Simple-Van-Tilian-Framework.pdf" }
+      ]
+    },
+    {
+      "title": "Part 1 - Argument from Abstract Objects",
+      "children": [
+        {
+          "title": "1. Preamble - The Logical Absolutes",
+          "items": [
+            { "title": "Essence", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/1. Preamble - The Logical Absolutes/01-Essence.pdf" },
+            { "title": "Paradox", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/1. Preamble - The Logical Absolutes/02-Paradox.pdf" }
+          ]
+        },
+        {
+          "title": "2. Introduction to the Argument",
+          "items": [
+            { "title": "Introduction to the Argument", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/2. Introduction to the Argument/Introduction-to-the-Argument.pdf" }
+          ]
+        },
+        {
+          "title": "3. Objections from Non-Classical Logics",
+          "items": [
+            { "title": "Intuitionism", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/3. Objections from Non-Classical Logics/01-Intuitionism.pdf" },
+            { "title": "Dialetheism", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/3. Objections from Non-Classical Logics/02-Dialetheism.pdf" }
+          ]
+        },
+        {
+          "title": "4. Objections from Nominalist Positions",
+          "items": [
+            { "title": "Introduction to Nominalist Objections", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/4. Objections from Nominalist Positions/01-Introduction-to-Nominalist-Objections.pdf" },
+            { "title": "Free Logic", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/4. Objections from Nominalist Positions/02-Free-Logic.pdf" },
+            { "title": "Pretense Theory", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/4. Objections from Nominalist Positions/03-Pretense-Theory.pdf" }
+          ]
+        },
+        {
+          "title": "5. Issues in Philosophical Theology",
+          "items": [
+            { "title": "God and Logic", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/5. Issues in Philosophical Theology/01-God-and-Logic.pdf" },
+            { "title": "Property Ascription", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/5. Issues in Philosophical Theology/02-Property-Ascription.pdf" }
+          ]
+        },
+        {
+          "title": "6. Objections from Quantum Mechanics",
+          "items": [
+            { "title": "The Phenomena", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/6. Objections from Quantum Mechanics/01-The-Phenomena.pdf" },
+            { "title": "Interpretations", "path": "../Transcendental-Thesis/Part 1 - Argument from Abstract Objects/6. Objections from Quantum Mechanics/02-Interpretations.pdf" }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Part 2 - Transcendental Argument from Propositions",
+      "items": [
+        { "title": "Introduction", "path": "../Transcendental-Thesis/Part 2 - Transcendental Argument from Propositions/01-Introduction.pdf" },
+        { "title": "Divine Conceptualism and the Argument from Thought", "path": "../Transcendental-Thesis/Part 2 - Transcendental Argument from Propositions/02-Divine-Conceptualism-and-the-Argument-from-Thought.pdf" },
+        { "title": "Intentionality and the Argument from Propositions", "path": "../Transcendental-Thesis/Part 2 - Transcendental Argument from Propositions/03-Intentionality-and-the-Argument-from-Propositions.pdf" }
+      ]
+    },
+    {
+      "title": "Part 3 - Coda",
+      "items": [
+        { "title": "Coda", "path": "../Transcendental-Thesis/Part 3 - Coda/Coda.pdf" }
+      ]
+    },
+    {
+      "title": "Part 4 - Bibliography",
+      "items": [
+        { "title": "Bibliography", "path": "../Transcendental-Thesis/Part 4 - Bibliography/Bibliography.pdf" }
+      ]
+    }
+  ]
+}
+
